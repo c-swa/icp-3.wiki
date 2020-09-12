@@ -20,8 +20,11 @@ In the *task-2* directory, is the Second Task. Further, in the *input* directory
 ![](https://raw.githubusercontent.com/c-swa/icp-3/master/Screenshots/Screen%20Shot%202020-09-11%20at%2022.01.16.png)
 ![](https://raw.githubusercontent.com/c-swa/icp-3/master/Screenshots/Screen%20Shot%202020-09-11%20at%2022.01.21.png)
 ### Code
+#### Task 2
 ![](https://raw.githubusercontent.com/c-swa/icp-3/master/Screenshots/Screen%20Shot%202020-09-11%20at%2021.53.51.png)
 ![](https://raw.githubusercontent.com/c-swa/icp-3/master/Screenshots/Screen%20Shot%202020-09-11%20at%2021.53.58.png)
+***
+##### Task 1
 ![](https://raw.githubusercontent.com/c-swa/icp-3/master/Screenshots/Screen%20Shot%202020-09-11%20at%2021.55.54.png)
 ![](https://raw.githubusercontent.com/c-swa/icp-3/master/Screenshots/Screen%20Shot%202020-09-11%20at%2021.55.54.png)
 ![](https://raw.githubusercontent.com/c-swa/icp-3/master/Screenshots/Screen%20Shot%202020-09-11%20at%2021.55.57.png)
