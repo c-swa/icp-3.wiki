@@ -15,3 +15,7 @@ In the top directory, is the First Task.
 In the *task-2* directory, is the Second Task. Further, in the *input* directory is where *index.html* for the second task can be found.
 
 ## Screenshots
+### Output
+![](https://raw.githubusercontent.com/c-swa/icp-3/master/Screenshots/Screen%20Shot%202020-09-11%20at%2022.01.07.png)
+![](https://raw.githubusercontent.com/c-swa/icp-3/master/Screenshots/Screen%20Shot%202020-09-11%20at%2022.01.16.png)
+![](https://raw.githubusercontent.com/c-swa/icp-3/master/Screenshots/Screen%20Shot%202020-09-11%20at%2022.01.21.png)
